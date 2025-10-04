@@ -1,0 +1,36 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .heading-L {
+    font-size: 40px;
+    kerning: 2.5px;
+    font-weight: bold;
+  }
+}
+.heading-M {
+  font-size: 24px;
+  kerning: 1.5px;
+  font-weight: bold;
+}
+
+.heading-S {
+  font-size: 20px;
+  kerning: 1.25px;
+  font-weight: bold;
+}
+
+.heading-XS {
+  font-size: 16px;
+  kerning: 1px;
+  font-weight: bold;
+}
+
+.cuerpo {
+  font-size: 14px;
+  kerning: 0.8px;
+  font-weight: 500;
+}
+
+.header {
+  height: 650px;
+  background-image: url("/src/assets/images/mobile/image-hero.jpg");
+  background-repeat: no-repeat;
+}/*# sourceMappingURL=Header.css.map */

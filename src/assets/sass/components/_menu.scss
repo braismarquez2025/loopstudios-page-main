@@ -1,0 +1,60 @@
+@use '../abstracts/index' as *;
+
+.menu {
+    background-color: black;
+    height: 100%;
+    width: 87%;
+    position: fixed;
+    z-index: 50;
+    padding: 40px 24px;
+
+    @include breakpoint(tablet) {
+        width: 79%;
+        padding: 64px 80px;
+    }
+
+    &_container {
+        height: 425px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        @include breakpoint(tablet) {
+            height: 530px;
+        }
+    }
+
+    &_header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        &-logo {
+            width: 144px;
+            height: 24px;
+
+            @include breakpoint(tablet) {
+                width: 192px;
+                height: 32px;
+            }
+        }
+    }
+
+    &_nav {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        a {
+            text-transform: uppercase;
+            text-decoration: none;
+            color: white;
+            cursor: pointer;
+        }
+    }
+
+}
+
+.hidden {
+    display: none;
+}

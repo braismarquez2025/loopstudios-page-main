@@ -1,0 +1,89 @@
+$bp-tablet: 768px;
+$bp-tablet-horizontal: 1024px;
+$bp-desktop: 1220px;
+$bp-desktop-xl: 1440px;
+
+//Colors
+$grey-200: #D8D8D8;
+$blue-100: #E5EAF1;
+$blue-50: #F6FAFF;
+
+//Fonts
+$font-primary: "Josefin Sans", sans-serif;
+
+.text-preset-1 {
+    font-size: 72px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-weight: 300;
+}
+
+.text-preset-2 {
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-weight: 300;
+}
+
+.text-preset-3 {
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-weight: 300;
+}
+
+@media (min-width: 768px) {
+    .text-preset-3 {
+        font-size: 72px;
+        line-height: 100%;
+    }
+}
+
+.text-preset-3.tablet {
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-weight: 300;
+}
+
+.text-preset-4 {
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-weight: 300;
+}
+
+@media (min-width: 768px) {
+    .text-preset-4 {
+        font-size: 48px;
+    }
+}
+
+
+.text-preset-5 {
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-weight: 300;
+
+}
+
+@media (min-width: 1440px) {
+    .text-preset-5 {
+        font-size: 32px;
+    }
+}
+
+.text-preset-6 {
+    font-size: 15px;
+    line-height: 165%;
+    letter-spacing: 0px;
+    font-weight: 400;
+}
+
+.text-preset-7 {
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 5px;
+    font-weight: 400;
+}
